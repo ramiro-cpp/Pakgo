@@ -1,0 +1,60 @@
+* {
+    padding: 0;
+    margin: 0;
+    text-decoration: none;
+    list-style: none;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+}
+
+body h1 {
+    margin-top: 60px;
+    text-align: center;
+    font-weight: 700;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.sucursales {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center; /* Ajusta el alineamiento horizontal */
+    gap: 20px; /* Espacio entre las sucursales */
+    width: 80%; /* Ancho del contenedor de sucursales */
+    margin-top: 90px; /* Ajuste el espacio superior según sea necesario */
+}
+
+.sucursal {
+    width: 280px;
+    height: 200px;
+    background-color: #fdfdfd;
+    border: solid 3px;
+    border-radius: 10px;
+    margin: 20px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center; /* Centra el contenido verticalmente */
+    padding-left: 20px;
+}
+
+.sucursal a {
+    background-color: #af0b0b;
+    padding: 5px 10px;
+    border-radius: 20px;
+    color: white;
+    text-align: center;
+    margin-top: 20px; /* Ajuste el margen superior según sea necesario */
+}
+
+.sucursal a:hover {
+    background-color: #9ec70c;
+}
+
+
+

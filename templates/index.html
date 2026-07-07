@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PACKGO</title>    
+    <link rel="icon" href="/static/img/descarga.png">
+    <link href="../static/css/index.css" rel="stylesheet">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">    
+
+    <title>Login</title>
+</head>
+<body>     
+    {% with messages = get_flashed_messages(with_categories=true) %}
+    {% if messages %}
+        {% for category, message in messages %}
+          <p id="errorIniciar">{{ message }}</p>
+        {% endfor %}
+    {% endif %}
+    {% endwith %}  
+
+    <div class="login"> 
+        <h1>Iniciar sesión</h1>
+
+        <form action="/validarRepartidor" method="post">   
+            
+            <label for="numero">Número de repartidor:
+                <input type="text" id="" placeholder="" name="numero">
+            </label>     
+            
+            <label for="dni">DNI:
+                <input type="text" id="" placeholder="" name="dni">
+            </label>      
+            
+            <input type="submit" value="Iniciar como repartidor">  
+
+            <span id="lineOr"></span>
+
+            <a href="/SucurDespachante">Iniciar como despachante</a>
+        </form>
+            
+        </div>
+    </div>
+
+    <script>
+        
+        function showFlashMessage(messageElementId) {
+            var messageElement = document.getElementById('errorIniciar');
+            if (messageElement) {
+                messageElement.style.display = 'block';
+                setTimeout(function() {
+                    messageElement.style.display = 'none';
+                }, 4000); // Oculta el mensaje después de 2 segundos
+            }
+        }
+
+        window.onload = function() {
+            showFlashMessage('flashMessage');
+        };
+    </script>
+
+</body>
+</html>
+
